@@ -1,0 +1,844 @@
+[
+  {
+    "id": "01",
+    "slug": "shared-pickup",
+    "title": "Shared stay and confirmed pickup",
+    "note": "Everett and Elijah spend two nights with Patrick and two with Alexis, who picks them up on November 30 at 3:30 PM.",
+    "origin": "Home",
+    "asOf": "2026-11-29",
+    "groups": [
+      {
+        "children": [
+          "Everett",
+          "Elijah"
+        ],
+        "owner": "Patrick",
+        "start": "2026-11-28",
+        "end": "2026-11-29",
+        "next": {
+          "owner": "Alexis",
+          "start": "2026-11-30",
+          "end": "2026-12-01"
+        },
+        "transports": [
+          {
+            "children": [
+              "Everett",
+              "Elijah"
+            ],
+            "actor": "Alexis",
+            "type": "pickup",
+            "date": "2026-11-30",
+            "time": "15:30"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "02",
+    "slug": "confirmed-dropoff",
+    "title": "Confirmed drop-off",
+    "note": "The overnight assignments match the shared pickup example, but Patrick drives both children to Alexis on November 30 at 3:30 PM.",
+    "origin": "Home",
+    "asOf": "2026-11-29",
+    "groups": [
+      {
+        "children": [
+          "Everett",
+          "Elijah"
+        ],
+        "owner": "Patrick",
+        "start": "2026-11-28",
+        "end": "2026-11-29",
+        "next": {
+          "owner": "Alexis",
+          "start": "2026-11-30",
+          "end": "2026-12-01"
+        },
+        "transports": [
+          {
+            "children": [
+              "Everett",
+              "Elijah"
+            ],
+            "actor": "Patrick",
+            "type": "dropoff",
+            "date": "2026-11-30",
+            "time": "15:30"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "03",
+    "slug": "pickup-time-missing",
+    "title": "Pickup time not set",
+    "note": "Alexis has agreed to pick up both children on November 30 and the family has yet to record a time.",
+    "origin": "Home",
+    "asOf": "2026-11-29",
+    "groups": [
+      {
+        "children": [
+          "Everett",
+          "Elijah"
+        ],
+        "owner": "Patrick",
+        "start": "2026-11-28",
+        "end": "2026-11-29",
+        "next": {
+          "owner": "Alexis",
+          "start": "2026-11-30",
+          "end": "2026-12-01"
+        },
+        "transports": [
+          {
+            "children": [
+              "Everett",
+              "Elijah"
+            ],
+            "actor": "Alexis",
+            "type": "pickup",
+            "date": "2026-11-30",
+            "time": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "04",
+    "slug": "rotation-only",
+    "title": "Next stay without transportation details",
+    "note": "The rotation establishes the first night with Alexis on November 30 and the driver and time are unspecified.",
+    "origin": "Home",
+    "asOf": "2026-11-29",
+    "groups": [
+      {
+        "children": [
+          "Everett",
+          "Elijah"
+        ],
+        "owner": "Patrick",
+        "start": "2026-11-28",
+        "end": "2026-11-29",
+        "next": {
+          "owner": "Alexis",
+          "start": "2026-11-30",
+          "end": "2026-12-01"
+        },
+        "transports": []
+      }
+    ]
+  },
+  {
+    "id": "05",
+    "slug": "no-next-stay",
+    "title": "No next stay scheduled",
+    "note": "Patrick has two assigned nights and the family has no later stay on its calendar.",
+    "origin": "Home",
+    "asOf": "2026-11-29",
+    "groups": [
+      {
+        "children": [
+          "Everett",
+          "Elijah"
+        ],
+        "owner": "Patrick",
+        "start": "2026-11-28",
+        "end": "2026-11-29",
+        "next": null,
+        "transports": []
+      }
+    ]
+  },
+  {
+    "id": "06",
+    "slug": "one-night-reversed",
+    "title": "One night each, reversed caregivers",
+    "note": "Elijah spends one night with Alexis, followed by one night with Patrick, who picks him up on November 30 at 8:00 AM.",
+    "origin": "Home",
+    "asOf": "2026-11-29",
+    "groups": [
+      {
+        "children": [
+          "Elijah"
+        ],
+        "owner": "Alexis",
+        "start": "2026-11-29",
+        "end": "2026-11-29",
+        "next": {
+          "owner": "Patrick",
+          "start": "2026-11-30",
+          "end": "2026-11-30"
+        },
+        "transports": [
+          {
+            "children": [
+              "Elijah"
+            ],
+            "actor": "Patrick",
+            "type": "pickup",
+            "date": "2026-11-30",
+            "time": "08:00"
+          }
+        ]
+      }
+    ],
+    "theme": "light"
+  },
+  {
+    "id": "07",
+    "slug": "shared-stays-separate-pickups",
+    "title": "Shared stays, different pickup times",
+    "note": "Both brothers follow the same rotation, but Alexis picks up Everett at 3:30 PM and Elijah at 5:00 PM on November 30.",
+    "origin": "Home",
+    "asOf": "2026-11-29",
+    "groups": [
+      {
+        "children": [
+          "Everett",
+          "Elijah"
+        ],
+        "owner": "Patrick",
+        "start": "2026-11-28",
+        "end": "2026-11-29",
+        "next": {
+          "owner": "Alexis",
+          "start": "2026-11-30",
+          "end": "2026-12-01"
+        },
+        "transports": [
+          {
+            "children": [
+              "Everett"
+            ],
+            "actor": "Alexis",
+            "type": "pickup",
+            "date": "2026-11-30",
+            "time": "15:30"
+          },
+          {
+            "children": [
+              "Elijah"
+            ],
+            "actor": "Alexis",
+            "type": "pickup",
+            "date": "2026-11-30",
+            "time": "17:00"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "08",
+    "slug": "different-child-schedules",
+    "title": "Different schedules for each child",
+    "note": "On November 29 Everett is with Patrick and Elijah is with Alexis, and their next stays begin on different dates.",
+    "origin": "Day",
+    "asOf": "2026-11-29",
+    "groups": [
+      {
+        "children": [
+          "Everett"
+        ],
+        "owner": "Patrick",
+        "start": "2026-11-28",
+        "end": "2026-11-29",
+        "next": {
+          "owner": "Alexis",
+          "start": "2026-11-30",
+          "end": "2026-12-01"
+        },
+        "transports": [
+          {
+            "children": [
+              "Everett"
+            ],
+            "actor": "Alexis",
+            "type": "pickup",
+            "date": "2026-11-30",
+            "time": "15:30"
+          }
+        ]
+      },
+      {
+        "children": [
+          "Elijah"
+        ],
+        "owner": "Alexis",
+        "start": "2026-11-29",
+        "end": "2026-11-30",
+        "next": {
+          "owner": "Patrick",
+          "start": "2026-12-01",
+          "end": "2026-12-02"
+        },
+        "transports": [
+          {
+            "children": [
+              "Elijah"
+            ],
+            "actor": "Patrick",
+            "type": "pickup",
+            "date": "2026-12-01",
+            "time": "16:00"
+          }
+        ]
+      }
+    ],
+    "selected": "2026-11-29"
+  },
+  {
+    "id": "09",
+    "slug": "long-stay-new-year",
+    "title": "Long stay across New Year",
+    "note": "Ten nights with Patrick span December 23 through January 1, followed by four nights with Alexis starting January 2.",
+    "origin": "Home",
+    "asOf": "2026-12-27",
+    "groups": [
+      {
+        "children": [
+          "Everett",
+          "Elijah"
+        ],
+        "owner": "Patrick",
+        "start": "2026-12-23",
+        "end": "2027-01-01",
+        "next": {
+          "owner": "Alexis",
+          "start": "2027-01-02",
+          "end": "2027-01-05"
+        },
+        "transports": [
+          {
+            "children": [
+              "Everett",
+              "Elijah"
+            ],
+            "actor": "Alexis",
+            "type": "pickup",
+            "date": "2027-01-02",
+            "time": "10:00"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "10",
+    "slug": "gap-between-stays",
+    "title": "Unassigned nights between stays",
+    "note": "Neither child has an assigned overnight on November 30 or December 1, and their confirmed stay with Alexis begins on December 2.",
+    "origin": "Home",
+    "asOf": "2026-11-29",
+    "groups": [
+      {
+        "children": [
+          "Everett",
+          "Elijah"
+        ],
+        "owner": "Patrick",
+        "start": "2026-11-28",
+        "end": "2026-11-29",
+        "next": {
+          "owner": "Alexis",
+          "start": "2026-12-02",
+          "end": "2026-12-03"
+        },
+        "transports": [
+          {
+            "children": [
+              "Everett",
+              "Elijah"
+            ],
+            "actor": "Alexis",
+            "type": "pickup",
+            "date": "2026-12-02",
+            "time": "08:30"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "11",
+    "slug": "next-stay-open-ended",
+    "title": "Next stay with an unknown end",
+    "note": "The next stay with Alexis starts on November 30 and its end date and pickup arrangements have yet to be recorded.",
+    "origin": "Home",
+    "asOf": "2026-11-29",
+    "groups": [
+      {
+        "children": [
+          "Everett",
+          "Elijah"
+        ],
+        "owner": "Patrick",
+        "start": "2026-11-28",
+        "end": "2026-11-29",
+        "next": {
+          "owner": "Alexis",
+          "start": "2026-11-30",
+          "end": null
+        },
+        "transports": []
+      }
+    ]
+  },
+  {
+    "id": "12",
+    "slug": "change-pending",
+    "title": "Pending overnight change",
+    "note": "The request to extend Patrick’s stay through November 30 is pending, so the two original stays and the November 30 pickup still apply.",
+    "origin": "Home",
+    "asOf": "2026-11-29",
+    "groups": [
+      {
+        "children": [
+          "Everett",
+          "Elijah"
+        ],
+        "owner": "Patrick",
+        "start": "2026-11-28",
+        "end": "2026-11-29",
+        "next": {
+          "owner": "Alexis",
+          "start": "2026-11-30",
+          "end": "2026-12-01"
+        },
+        "transports": [
+          {
+            "children": [
+              "Everett",
+              "Elijah"
+            ],
+            "actor": "Alexis",
+            "type": "pickup",
+            "date": "2026-11-30",
+            "time": "15:30"
+          }
+        ],
+        "pending": "View pending request"
+      }
+    ]
+  },
+  {
+    "id": "13",
+    "slug": "change-accepted",
+    "title": "Accepted overnight and pickup changes",
+    "note": "Patrick’s approved extension adds November 30 to his stay and Alexis’s confirmed pickup moves to December 1 at 3:30 PM.",
+    "origin": "Home",
+    "asOf": "2026-11-29",
+    "groups": [
+      {
+        "children": [
+          "Everett",
+          "Elijah"
+        ],
+        "owner": "Patrick",
+        "start": "2026-11-28",
+        "end": "2026-11-30",
+        "next": {
+          "owner": "Alexis",
+          "start": "2026-12-01",
+          "end": "2026-12-01"
+        },
+        "transports": [
+          {
+            "children": [
+              "Everett",
+              "Elijah"
+            ],
+            "actor": "Alexis",
+            "type": "pickup",
+            "date": "2026-12-01",
+            "time": "15:30"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "14",
+    "slug": "past-day",
+    "title": "Past stay opened from Calendar",
+    "note": "November 22 is selected and the sheet shows the following stay and the pickup scheduled for November 23 without claiming it occurred.",
+    "origin": "Day",
+    "asOf": "2026-11-29",
+    "groups": [
+      {
+        "children": [
+          "Everett",
+          "Elijah"
+        ],
+        "owner": "Alexis",
+        "start": "2026-11-21",
+        "end": "2026-11-22",
+        "next": {
+          "owner": "Patrick",
+          "start": "2026-11-23",
+          "end": "2026-11-24"
+        },
+        "transports": [
+          {
+            "children": [
+              "Everett",
+              "Elijah"
+            ],
+            "actor": "Patrick",
+            "type": "pickup",
+            "date": "2026-11-23",
+            "time": "08:15"
+          }
+        ]
+      }
+    ],
+    "selected": "2026-11-22"
+  },
+  {
+    "id": "15",
+    "slug": "future-day",
+    "title": "Future stay opened from Calendar",
+    "note": "December 4 is selected and the sheet shows the next scheduled stay after it even though the family has yet to arrange transportation.",
+    "origin": "Day",
+    "asOf": "2026-11-29",
+    "groups": [
+      {
+        "children": [
+          "Everett",
+          "Elijah"
+        ],
+        "owner": "Patrick",
+        "start": "2026-12-02",
+        "end": "2026-12-04",
+        "next": {
+          "owner": "Alexis",
+          "start": "2026-12-05",
+          "end": "2026-12-06"
+        },
+        "transports": []
+      }
+    ],
+    "selected": "2026-12-04",
+    "events": [
+      {
+        "title": "Karate Practice",
+        "time": "4:00 PM",
+        "scope": "Everett"
+      }
+    ]
+  },
+  {
+    "id": "16",
+    "slug": "only-one-child-has-pickup",
+    "title": "Pickup confirmed for one child",
+    "note": "Both children share the same overnight stays. Only Everett has an assigned pickup, at school.",
+    "origin": "Home",
+    "asOf": "2026-11-29",
+    "groups": [
+      {
+        "children": [
+          "Everett",
+          "Elijah"
+        ],
+        "owner": "Patrick",
+        "start": "2026-11-28",
+        "end": "2026-11-29",
+        "next": {
+          "owner": "Alexis",
+          "start": "2026-11-30",
+          "end": "2026-12-01"
+        },
+        "transports": [
+          {
+            "children": [
+              "Everett"
+            ],
+            "actor": "Alexis",
+            "type": "pickup",
+            "date": "2026-11-30",
+            "time": "15:30",
+            "location": "School"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "17",
+    "slug": "time-known-driver-unassigned",
+    "title": "Time agreed, driver unspecified",
+    "note": "The confirmed handoff is at 3:30 PM on November 30. Neither caregiver has a recorded driving assignment.",
+    "origin": "Home",
+    "asOf": "2026-11-29",
+    "groups": [
+      {
+        "children": [
+          "Everett",
+          "Elijah"
+        ],
+        "owner": "Patrick",
+        "start": "2026-11-28",
+        "end": "2026-11-29",
+        "next": {
+          "owner": "Alexis",
+          "start": "2026-11-30",
+          "end": "2026-12-01"
+        },
+        "transports": [
+          {
+            "children": [
+              "Everett",
+              "Elijah"
+            ],
+            "actor": null,
+            "type": "handoff",
+            "date": "2026-11-30",
+            "time": "15:30"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "18",
+    "slug": "day-without-a-stay",
+    "title": "Unassigned day opened from Calendar",
+    "note": "December 1 has no assigned overnight. The day still shows its actual events and the existing event action.",
+    "origin": "Day",
+    "asOf": "2026-11-29",
+    "selected": "2026-12-01",
+    "groups": [],
+    "events": [
+      {
+        "title": "Dental appointment",
+        "time": "3:00 PM",
+        "scope": "Elijah"
+      }
+    ]
+  },
+  {
+    "id": "19",
+    "slug": "clock-change-large-type",
+    "title": "Clock-change weekend at larger text size",
+    "note": "Three children share two overnights across the March clock change in America/Chicago, followed by one night with Alexis. This example uses a narrow layout and larger text.",
+    "origin": "Home",
+    "asOf": "2027-03-14",
+    "groups": [
+      {
+        "children": [
+          "Everett",
+          "Elijah",
+          "Josephine"
+        ],
+        "owner": "Patrick",
+        "start": "2027-03-13",
+        "end": "2027-03-14",
+        "next": {
+          "owner": "Alexis",
+          "start": "2027-03-15",
+          "end": "2027-03-15"
+        },
+        "transports": [
+          {
+            "children": [
+              "Everett",
+              "Elijah",
+              "Josephine"
+            ],
+            "actor": "Alexis",
+            "type": "pickup",
+            "date": "2027-03-15",
+            "time": "07:45"
+          }
+        ]
+      }
+    ],
+    "large": true,
+    "zone": "America/Chicago"
+  },
+  {
+    "id": "day-refinement",
+    "slug": "day-details-next-stay",
+    "asOf": "2026-11-28",
+    "selected": "2026-12-01",
+    "accent": "blue",
+    "groups": [
+      {
+        "children": [
+          "Everett"
+        ],
+        "owner": "Alexis",
+        "start": "2026-11-30",
+        "end": "2026-12-01",
+        "next": {
+          "owner": "Patrick",
+          "start": "2026-12-02",
+          "end": "2026-12-04"
+        },
+        "transports": [
+          {
+            "children": [
+              "Everett"
+            ],
+            "date": "2026-12-02",
+            "time": "09:00"
+          }
+        ]
+      },
+      {
+        "children": [
+          "Elijah"
+        ],
+        "owner": "Patrick",
+        "start": "2026-11-29",
+        "end": "2026-12-01",
+        "next": {
+          "owner": "Alexis",
+          "start": "2026-12-02",
+          "end": "2026-12-02"
+        },
+        "transports": [
+          {
+            "children": [
+              "Elijah"
+            ],
+            "date": "2026-12-02",
+            "time": "10:30",
+            "actor": "Patrick"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "day-assigned-pickup",
+    "slug": "day-details-different-pickup-driver",
+    "asOf": "2026-12-01",
+    "groups": [
+      {
+        "children": [
+          "Everett"
+        ],
+        "owner": "Alexis",
+        "start": "2026-11-30",
+        "end": "2026-12-01",
+        "next": {
+          "owner": "Patrick",
+          "start": "2026-12-02",
+          "end": "2026-12-04"
+        },
+        "transports": [
+          {
+            "children": [
+              "Everett"
+            ],
+            "date": "2026-12-02",
+            "time": "09:00",
+            "actor": "Alexis",
+            "location": "North entrance"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "day-child-specific-pickups",
+    "asOf": "2026-12-01",
+    "selected": "2026-12-01",
+    "groups": [
+      {
+        "children": ["Everett", "Avery"],
+        "owner": "Alexis",
+        "start": "2026-11-30",
+        "end": "2026-12-01",
+        "next": { "owner": "Patrick", "start": "2026-12-02", "end": "2026-12-04" },
+        "transports": [
+          { "children": ["Everett"], "date": "2026-12-02", "actor": "Patrick", "time": "09:00" },
+          { "children": ["Avery"], "date": "2026-12-02", "actor": "Patrick", "time": "11:00" }
+        ]
+      },
+      {
+        "children": ["Elijah"],
+        "owner": "Patrick",
+        "start": "2026-11-30",
+        "end": "2026-12-02",
+        "next": { "owner": "Alexis", "start": "2026-12-03", "end": "2026-12-04" },
+        "transports": [
+          { "children": ["Elijah"], "date": "2026-12-03", "actor": "Alexis", "time": "09:00" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "day-single-pickup",
+    "slug": "day-details-one-upcoming-pickup",
+    "asOf": "2026-12-01",
+    "selected": "2026-12-01",
+    "accent": "blue",
+    "groups": [
+      {
+        "children": [
+          "Everett"
+        ],
+        "owner": "Alexis",
+        "start": "2026-11-30",
+        "end": "2026-12-01",
+        "next": {
+          "owner": "Patrick",
+          "start": "2026-12-02",
+          "end": "2026-12-04"
+        },
+        "transports": [
+          {
+            "children": [
+              "Everett"
+            ],
+            "date": "2026-12-02",
+            "time": "09:00"
+          }
+        ]
+      },
+      {
+        "children": [
+          "Elijah"
+        ],
+        "owner": "Patrick",
+        "start": "2026-11-28",
+        "end": "2026-11-30",
+        "next": {
+          "owner": "Alexis",
+          "start": "2026-12-01",
+          "end": "2026-12-02"
+        },
+        "transports": [
+          {
+            "children": [
+              "Elijah"
+            ],
+            "date": "2026-12-01",
+            "time": "09:00"
+          }
+        ]
+      }
+    ],
+    "events": [
+      {
+        "title": "New event",
+        "startDate": "2026-11-30",
+        "time": "3:00 PM",
+        "endDate": "2026-12-03",
+        "endTime": "4:00 PM",
+        "scope": "All children"
+      },
+      {
+        "title": "Test",
+        "time": "3:00 PM",
+        "scope": "All children"
+      }
+    ]
+  }
+]

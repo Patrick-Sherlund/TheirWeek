@@ -1,0 +1,2 @@
+THEIRWEEK_ENVIRONMENT = production
+#include? "Production.local.xcconfig"

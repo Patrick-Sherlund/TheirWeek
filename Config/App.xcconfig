@@ -1,0 +1,8 @@
+THEIRWEEK_ENVIRONMENT = local
+// Set these in Local.xcconfig or the build environment for a hosted build.
+SUPABASE_HOST =
+SUPABASE_PUBLISHABLE_KEY =
+GOOGLE_WEB_CLIENT_ID =
+SUPPORT_URL =
+PRIVACY_URL =
+#include? "Local.xcconfig"

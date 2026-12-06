@@ -1,0 +1,2 @@
+THEIRWEEK_ENVIRONMENT = beta
+#include? "Beta.local.xcconfig"

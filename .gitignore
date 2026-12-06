@@ -1,0 +1,12 @@
+DerivedData/
+*.xcuserstate
+xcuserdata/
+Config/Local.xcconfig
+supabase/.temp/
+supabase/.branches/
+.env
+.DS_Store
+Config/*.local.xcconfig
+/0
+# Simulator captures may contain pilot family records. Stage reviewed fixtures explicitly.
+/docs/previews/

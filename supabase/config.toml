@@ -1,0 +1,54 @@
+project_id = "theirweek"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[db]
+port = 54322
+shadow_port = 54320
+major_version = 17
+
+[studio]
+enabled = true
+port = 54323
+
+[storage]
+enabled = true
+file_size_limit = "6MiB"
+
+[auth]
+enabled = true
+site_url = "theirweek://auth"
+enable_signup = true
+enable_anonymous_sign_ins = false
+
+[auth.email]
+enable_signup = false
+
+[functions.finalize-media]
+verify_jwt = false
+
+[functions.delete-account]
+verify_jwt = false
+
+[functions.apple-authorization]
+verify_jwt = false
+
+[functions.dispatch-jobs]
+verify_jwt = false
+
+[functions.google-calendar]
+verify_jwt = false
+
+[functions.google-callback]
+verify_jwt = false
+
+[functions.send-parent-invitation]
+verify_jwt = false
+
+[functions.parent-avatar]
+verify_jwt = false
